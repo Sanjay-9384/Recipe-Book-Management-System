@@ -1,0 +1,199 @@
+.recipe-form-page {
+  padding: 3rem 0 6rem;
+}
+
+.form-container {
+  max-width: 860px;
+}
+
+.form-header-bar {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.form-title-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-main-heading {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--text-main);
+  letter-spacing: -0.5px;
+}
+
+.form-sub-heading {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+.recipe-editor-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.form-section-card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.section-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.section-card-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.section-card-sub {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.form-row-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.input-error {
+  border-color: #DC2F02 !important;
+  box-shadow: 0 0 0 3px rgba(220, 47, 2, 0.12) !important;
+}
+
+.mb-2 {
+  margin-bottom: 0.75rem;
+}
+
+/* Image preview box */
+.image-preview-box {
+  margin-top: 0.85rem;
+  padding: 1rem;
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-color);
+}
+
+.preview-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.image-preview {
+  max-height: 220px;
+  width: auto;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  object-fit: cover;
+}
+
+/* Dynamic Rows */
+.dynamic-rows-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.ingredient-input-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.input-field-grow {
+  flex-grow: 1;
+}
+
+.input-field-small {
+  width: 140px;
+}
+
+.row-delete-btn {
+  background: none;
+  border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.row-delete-btn:hover {
+  color: #DC2F02;
+  background-color: #FFF0EB;
+}
+
+/* Instructions Dynamic Row */
+.instruction-input-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.step-counter-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.4rem;
+}
+
+/* Submit Bar */
+.form-submit-bar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .form-row-2, .form-row-4 {
+    grid-template-columns: 1fr;
+  }
+  .ingredient-input-row {
+    flex-wrap: wrap;
+  }
+  .input-field-small {
+    width: calc(50% - 1rem);
+  }
+  .form-main-heading {
+    font-size: 1.8rem;
+  }
+}
